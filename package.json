@@ -1,0 +1,30 @@
+{
+  "name": "all-right",
+  "version": "1.0.0",
+  "description": "Playwright smoke tests (minimal element-interaction layer extracted from QA/Playwright)",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "lint": "eslint -c .eslintrc.json --ext .ts src --cache",
+    "lintFix": "eslint -c .eslintrc.json --ext .ts src --cache --fix",
+    "docker:build": "docker build -t all-right-tests .",
+    "docker:test": "docker run --rm all-right-tests"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "1.57.0",
+    "@types/node": "20.8.10",
+    "@typescript-eslint/eslint-plugin": "6.10.0",
+    "@typescript-eslint/parser": "6.10.0",
+    "dotenv": "16.3.1",
+    "eslint": "8.53.0",
+    "eslint-plugin-import": "2.29.0",
+    "log4js": "6.9.1",
+    "prettier": "3.2.5",
+    "typescript": "5.3.3"
+  }
+}
